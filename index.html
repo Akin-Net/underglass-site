@@ -18,15 +18,24 @@ nav a { margin-right: 1.25rem; }
 ul { padding-left: 1.2rem; }
 li { margin: .35rem 0; }
 footer { margin-top: 3rem; color: #9a90a8; font-size: .85rem; }
+main.wide { max-width: 64rem; }
+.board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; align-items: start; }
+.col h2 { margin: 0 0 .75rem; font-size: .95rem; letter-spacing: .1em; text-transform: uppercase; color: #9a90a8; }
+.card { background: #221d28; border: 1px solid #3a3242; border-radius: 6px; padding: .8rem 1rem; margin-bottom: .9rem; }
+.now .card { border-left: 3px solid #f2cf72; }
+.card h3 { margin: 0 0 .3rem; font-size: 1.1rem; }
+.card p, .empty { margin: 0; color: #cfc5b4; font-size: .95rem; }
+.released { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #3a3242; color: #cfc5b4; }
+@media (max-width: 760px) { .board { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 <main>
-<nav><a href="./">Underglass</a><a href="whats-new.html">What's new</a><a href="privacy.html">Privacy policy</a></nav>
+<nav><a href="./">Underglass</a><a href="whats-new.html">What's new</a><a href="roadmap.html">Roadmap</a><a href="privacy.html">Privacy policy</a></nav>
 <h1>Underglass</h1>
 <p class="sub">An idle dungeon crawler that lives on your phone's wallpaper.</p>
 <p>A party of heroes explores the dungeon beneath your phone's glass, floor by floor, from the gate of Hell down to its frozen bottom. They fight, find gear and take the stairs on their own; open the game to equip them, hire new heroes and choose where they go.</p>
-<ul><li><a href="whats-new.html">What's new</a>: every release.</li><li><a href="privacy.html">Privacy policy</a>: the game collects nothing.</li></ul>
+<ul><li><a href="whats-new.html">What's new</a>: every release.</li><li><a href="roadmap.html">Roadmap</a>: what's coming next.</li><li><a href="privacy.html">Privacy policy</a>: the game collects nothing.</li></ul>
 <footer>Underglass, a live wallpaper RPG by BzuM.</footer>
 </main>
 </body>
